@@ -5,7 +5,7 @@
 {% block content %}
 
 <div class="govuk-grid-row">
-  <div class="govuk-grid-column-two-thirds">
+  <div class="govuk-grid-column-full">
 
     <h1 class="govuk-heading-l">
       Defra account prototypes
@@ -13,20 +13,21 @@
     <h2 class="govuk-heading-m">
       Registration
     </h2>
-    
-    <table class="govuk-table">
-      <thead class="govuk-table__head">
-        <tr class="govuk-table__row">
-          <th class="govuk-table__header" scope="col"> Description </th>
-          <th class="govuk-table__header" scope="col"> Date </th>
-          <th class="govuk-table__header" scope="col"> Status </th>
-          <th class="govuk-table__header" scope="col"> Link </th>
-        </tr>
-      </thead>
-      <tbody class="govuk-table__body">
+
+  <table class="govuk-table">
+    <thead class="govuk-table__head">
+      <tr class="govuk-table__row">
+        <th class="govuk-table__header" scope="col"> Description </th>
+        <th class="govuk-table__header" scope="col"> Date </th>
+        <th class="govuk-table__header" scope="col"> Status </th>
+        <th class="govuk-table__header" scope="col"> Link </th>
+      </tr>
+    </thead>
+    <tbody class="govuk-table__body">
+
       <tr class="govuk-table__row">
         <td class="govuk-table__cell">
-          Reg redesign
+          Registration redesign
         </td>
         <td class="govuk-table__cell">
           Oct 2026
@@ -43,110 +44,106 @@
       </tr>
       </tbody>
     </table>
+      <h2 class="govuk-heading-m">
+            Account management as is
+          </h2>
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="col"> Description </th>
+            <th class="govuk-table__header" scope="col"> Date </th>
+            <th class="govuk-table__header" scope="col"> Status </th>
+            <th class="govuk-table__header" scope="col"> Link </th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell">
+              Team member
+            </td>
+            <td class="govuk-table__cell">
+              Oct 2026
+            </td>
+            <td class="govuk-table__cell">
+              {{govukTag({
+                text: "WIP",
+                classes: "govuk-tag--grey"
+              })}}
+            </td>
+            <td class="govuk-table__cell">
+              <a class="govuk-link" href="/start?userType=member&regSignIn=signIn">Version 0</a>
+            </td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell">
+              Admin
+            </td>
+            <td class="govuk-table__cell">
+              Oct 2026
+            </td>
+            <td class="govuk-table__cell">
+              {{govukTag({
+                text: "WIP",
+                classes: "govuk-tag--grey"
+              })}}
+            </td>
+            <td class="govuk-table__cell">
+              <a class="govuk-link" href="/start?userType=admin&regSignIn=signIn">Version 0</a>
+            </td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell">
+              Agent
+            </td>
+            <td class="govuk-table__cell">
+              Oct 2026
+            </td>
+            <td class="govuk-table__cell">
+              {{govukTag({
+                text: "WIP",
+                classes: "govuk-tag--grey"
+              })}}
+            </td>
+            <td class="govuk-table__cell">
+              <a class="govuk-link" href="/acm-archive/acm-start">Version 0</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
 
-    <h2 class="govuk-heading-m">
-    Account management as is
-    </h2>
-  
-    <table class="govuk-table">
-      <thead class="govuk-table__head">
+      <h2 class="govuk-heading-m">
+      Redesigned account management and agent journey
+      </h2>
+
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="col"> Description </th>
+            <th class="govuk-table__header" scope="col"> Date </th>
+            <th class="govuk-table__header" scope="col"> Status </th>
+            <th class="govuk-table__header" scope="col"> Link </th>
+          </tr>
+      </thead>
+      <tbody class="govuk-table__body">
         <tr class="govuk-table__row">
-          <th class="govuk-table__header" scope="col"> Description </th>
-          <th class="govuk-table__header" scope="col"> Date </th>
-          <th class="govuk-table__header" scope="col"> Status </th>
-          <th class="govuk-table__header" scope="col"> Link </th>
+          <td class="govuk-table__cell">
+            Account
+          </td>
+          <td class="govuk-table__cell">
+            Oct 2026
+          </td>
+          <td class="govuk-table__cell">
+            {{govukTag({
+              text: "WIP",
+              classes: "govuk-tag--grey"
+            })}}
+          </td>
+          <td class="govuk-table__cell">
+            <a class="govuk-link" href="/start?userType=member&regSignIn=signIn">Version 1</a>
+          </td>
         </tr>
-    </thead>
-    <tbody class="govuk-table__body">
-      <tr class="govuk-table__row">
-        <td class="govuk-table__cell">
-          Team member
-        </td>
-        <td class="govuk-table__cell">
-          Oct 2026
-        </td>
-        <td class="govuk-table__cell">
-          {{govukTag({
-            text: "WIP",
-            classes: "govuk-tag--grey"
-          })}}
-        </td>
-        <td class="govuk-table__cell">
-          <a class="govuk-link" href="/start?userType=member&regSignIn=signIn">Version 0</a>
-        </td>
-      </tr>
-      
-      <tr class="govuk-table__row">
-        <td class="govuk-table__cell">
-          Admin
-        </td>
-        <td class="govuk-table__cell">
-          Oct 2026
-        </td>
-        <td class="govuk-table__cell">
-          {{govukTag({
-            text: "WIP",
-            classes: "govuk-tag--grey"
-          })}}
-        </td>
-        
-        <td class="govuk-table__cell">
-          <a class="govuk-link" href="/acm-archive/acm-start">Version 0</a>
-        </td>
-      </tr>
-      <tr class="govuk-table__row">
-        <td class="govuk-table__cell">
-          Agent
-        </td>
-        <td class="govuk-table__cell">
-          Oct 2026
-        </td>
-        <td class="govuk-table__cell">
-          {{govukTag({
-            text: "WIP",
-            classes: "govuk-tag--grey"
-          })}}
-        </td>
-        <td class="govuk-table__cell">
-          <a class="govuk-link" href="/acm-archive/acm-start">Version 0</a>
-        </td>
-      </tr>
-    </tbody>
-    </table>
-
-    <h2 class="govuk-heading-m">
-    Redesigned account management and agent journey
-    </h2>
-
-    <table class="govuk-table">
-      <thead class="govuk-table__head">
-        <tr class="govuk-table__row">
-          <th class="govuk-table__header" scope="col"> Description </th>
-          <th class="govuk-table__header" scope="col"> Date </th>
-          <th class="govuk-table__header" scope="col"> Status </th>
-          <th class="govuk-table__header" scope="col"> Link </th>
-        </tr>
-    </thead>
-    <tbody class="govuk-table__body">
-      <tr class="govuk-table__row">
-        <td class="govuk-table__cell">
-          Account
-        </td>
-        <td class="govuk-table__cell">
-          Oct 2026
-        </td>
-        <td class="govuk-table__cell">
-          {{govukTag({
-            text: "WIP",
-            classes: "govuk-tag--grey"
-          })}}
-        </td>
-        <td class="govuk-table__cell">
-          <a class="govuk-link" href="/start?userType=member&regSignIn=signIn">Version 1</a>
-        </td>
-      </tr>
-    </tbody>
-    </table>
+      </tbody>
+      </table>
     </div>
   </div>
 {% endblock %}
