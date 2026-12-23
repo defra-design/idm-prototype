@@ -4,4 +4,17 @@
 // 
 @import "./card.scss";
 
- 
+ .pretend-email p {
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.pretend-email-content header {
+  padding-top: 1em;
+  background-color: #0b0c0c;
+}
+
+.pretend-email-content h1 {
+  margin-top: 1em;
+}
